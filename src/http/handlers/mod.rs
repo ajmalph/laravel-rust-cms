@@ -1,0 +1,15 @@
+pub mod admin_activity;
+pub mod admin_dashboard;
+pub mod admin_media;
+pub mod admin_menus;
+pub mod admin_passwords;
+pub mod admin_post_types;
+pub mod admin_posts;
+pub mod admin_profile;
+pub mod admin_roles;
+pub mod admin_sessions;
+pub mod admin_settings;
+pub mod admin_taxonomies;
+pub mod admin_users;
+pub mod public_content;
+pub mod welcome;
